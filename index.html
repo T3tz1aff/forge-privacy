@@ -5,11 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FORGE — Datenschutzerklärung · Privacy Policy</title>
   <!--
-    ENTWURF / DRAFT (27. Dezember 2026), Audit P1-08 / P2-27. Vor dem Veröffentlichen prüfen:
-    - Postanschrift des Verantwortlichen in beiden Sprachfassungen eintragen (siehe TODO-Kommentare).
-    - Links zu den Datenschutzerklärungen von Apple, Strava, Garmin und jsDelivr einmal aufrufen.
+    ENTWURF / DRAFT (1. Januar 2027). Vor dem Veröffentlichen prüfen:
+    - Links zu den Datenschutzerklärungen von Apple, Google, Strava, Garmin und jsDelivr einmal aufrufen.
     - Den Text am besten fachlich (rechtlich) prüfen lassen.
-    Die Fassung beschreibt die App nach dem Deep Audit (TestFlight-Build 82).
+    Gleicher Text wie docs/appstore/PRIVACY_POLICY.md in fitness-forge.
   -->
   <style>
     :root { color-scheme: light dark; }
@@ -40,13 +39,14 @@
   <p class="lang"><strong>Deutsch</strong> · <a href="#en" hreflang="en">English version below</a></p>
 
   <h1>FORGE — Datenschutzerklärung</h1>
-  <p class="updated">Stand: 31. Dezember 2026</p>
+  <p class="updated">Stand: 1. Januar 2027</p>
 
-  <p class="lede">FORGE („die App“) ist eine App für Krafttraining auf iPhone und Apple Watch. Diese Erklärung sagt dir, welche Daten die App verarbeitet, wohin sie gelangen und welche Rechte du hast. Kurz gesagt: <strong>Deine Trainings- und Gesundheitsdaten liegen auf deinen Geräten und in deinem eigenen privaten iCloud-Konto. Wir als Entwickler haben darauf keinen Zugriff.</strong> Daten gehen nur an Dritte, wenn du Strava oder Garmin verbindest, und wenn die App Übungsfotos aus dem Internet lädt. Beides ist unten beschrieben.</p>
+  <p class="lede">FORGE („die App“) ist eine App für Krafttraining auf iPhone und Apple Watch. Diese Erklärung sagt dir, welche Daten die App verarbeitet, wohin sie gelangen und welche Rechte du hast. Kurz gesagt: <strong>Deine Trainings- und Gesundheitsdaten liegen auf deinen Geräten und in deinem eigenen privaten iCloud-Konto. Wir als Entwickler haben darauf keinen Zugriff.</strong> Die Version aus dem App Store enthält weder Strava noch Garmin Connect noch Übungsfotos aus dem Internet. Diese drei Funktionen gibt es nur in Testversionen über TestFlight. Strava und Garmin Connect sind dort experimentelle Verbindungen, die noch nicht fertig entwickelt sind. Alle drei Funktionen sind ausgeschaltet, bis du sie im Entwicklermenü einschaltest; solange eine Funktion aus ist, ruft FORGE den Dienst nicht ab. Was beim Einschalten an Dritte geht, steht in den Abschnitten 5 bis 7.</p>
 
   <h2>1. Verantwortlicher</h2>
   <p>Alexander Senf<br>
-  <!-- TODO vor Veröffentlichung: Postanschrift eintragen (Straße Hausnummer, PLZ Ort, Land). Nicht erfinden. -->
+  Limbacher Str. 41<br>
+  09113 Chemnitz, Deutschland<br>
   E-Mail: <a href="mailto:kontakt@senf-spricht.de">kontakt@senf-spricht.de</a></p>
   <p>„Wir“ und „uns“ meint in dieser Erklärung den Entwickler. Ein Datenschutzbeauftragter ist nicht benannt.</p>
 
@@ -80,22 +80,26 @@
   </ul>
   <p>Daten aus Apple Health wertet die App auf deinem Gerät aus. FORGE speichert sie nicht in iCloud (Ausnahmen: der Wert des Schlaf-Reglers, den du bestätigst, siehe Abschnitt 2, ein Körpergewicht, das du selbst in dein Profil übernimmst, und was die App daraus für dein Training ableitet, siehe Abschnitt 3). Sie gehen nicht an Strava oder Garmin, nicht an uns und werden nicht für Werbung oder Marketing genutzt.</p>
 
-  <h2>5. Strava (optional)</h2>
+  <h2>5. Strava (nur in Testversionen, optional)</h2>
+  <p>Die Version aus dem App Store hat keine Strava-Verbindung. In Testversionen ist sie experimentell und noch nicht fertig entwickelt. In einer TestFlight-Version gilt dieser Abschnitt, wenn du Strava im Entwicklermenü einschaltest.</p>
   <p>Wenn du Strava verbindest, meldest du dich in einem Anmeldefenster direkt bei Strava an. FORGE sieht dein Strava-Passwort nicht. Die App erhält Zugangsschlüssel (Tokens) mit der Strava-Berechtigung zum Hochladen von Aktivitäten (<code>activity:write</code>), sowie deine Strava-Athleten-ID und deinen Namen bei Strava. Beides liegt im iOS-Schlüsselbund auf diesem Gerät.</p>
   <p>Hochgeladen wird eine FIT-Datei der Einheit mit Übungen, Sätzen, Wiederholungen, Gewichten, Zeiten und dem Namen der Einheit. Sie enthält keine Daten aus Apple Health. Wann das passiert, wählst du unter Einstellungen › Strava › „Trainings teilen“: „Jedes Mal fragen“ (Voreinstellung), „Automatisch“ (jede abgeschlossene Einheit wird ohne weitere Nachfrage hochgeladen) oder „Nie“.</p>
   <p>Für die Daten in deinem Strava-Konto gilt die <a href="https://www.strava.com/legal/privacy">Datenschutzerklärung von Strava</a>.</p>
 
-  <h2>6. Garmin Connect (optional)</h2>
+  <h2>6. Garmin Connect (nur in Testversionen, optional)</h2>
+  <p>Die Version aus dem App Store hat keine Garmin-Verbindung. In Testversionen ist sie experimentell und noch nicht fertig entwickelt. In einer TestFlight-Version gilt dieser Abschnitt, wenn du Garmin Connect im Entwicklermenü einschaltest.</p>
   <p>Wenn du Garmin verbindest, gibst du in FORGE die E-Mail-Adresse und das Passwort deines Garmin-Kontos ein, falls verlangt auch einen Bestätigungscode. FORGE sendet diese Angaben direkt an Garmin (<code>sso.garmin.com</code>) und erhält dafür Zugangsschlüssel (Tokens). <strong>Dein Passwort speichert die App nicht.</strong> Die E-Mail-Adresse und die Zugangsschlüssel liegen im iOS-Schlüsselbund auf diesem Gerät.</p>
   <p>Die Verbindung nutzt eine <strong>inoffizielle Schnittstelle</strong>, die Garmin nicht für andere Apps bereitstellt. Sie kann ausfallen, wenn Garmin etwas ändert.</p>
   <ul>
-    <li><strong>Erholungsdaten importieren:</strong> Solange Garmin verbunden ist, ruft FORGE aus deinem Garmin-Konto deine HRV, deinen Ruhepuls und deine Schlafdauer ab, außerdem deinen Garmin-Anzeigenamen, den die Schnittstelle für diese Abrufe braucht. Ist „Ausdauertraining berücksichtigen“ eingeschaltet, liest FORGE auch deine letzten Läufe, Radfahrten und ähnliche Aktivitäten mit Dauer, Herzfrequenz und Trainingseffekt. Die Werte bleiben auf diesem Gerät (Abschnitt 3).</li>
+    <li><strong>Erholungsdaten importieren:</strong> Solange Garmin eingeschaltet und verbunden ist, ruft FORGE aus deinem Garmin-Konto deine HRV, deinen Ruhepuls und deine Schlafdauer ab, außerdem deinen Garmin-Anzeigenamen, den die Schnittstelle für diese Abrufe braucht. Ist „Ausdauertraining berücksichtigen“ eingeschaltet, liest FORGE auch deine letzten Läufe, Radfahrten und ähnliche Aktivitäten mit Dauer, Herzfrequenz und Trainingseffekt. Die Werte bleiben auf diesem Gerät (Abschnitt 3).</li>
     <li><strong>Trainings hochladen:</strong> FORGE lädt dieselbe FIT-Datei wie bei Strava zu Garmin Connect hoch, prüft danach, ob die Aktivität in deinem Konto angekommen ist (falls nötig über deine Aktivitätenliste), und benennt sie nach der Einheit. Wann das passiert, wählst du unter Einstellungen › Garmin Connect › „Trainings hochladen“: „Jedes Mal fragen“ (Voreinstellung), „Automatisch“ oder „Nie“.</li>
   </ul>
   <p>Für die Daten in deinem Garmin-Konto gilt die <a href="https://www.garmin.com/privacy/connect/">Datenschutzerklärung von Garmin</a>.</p>
   <p>Teilst du Trainings selbst über das iOS-Teilen-Menü (als FIT-Datei, als Bild oder als CSV-Datei mit allen Sätzen und deinen Notizen zu Trainings und Übungen oder mit deinen eingetragenen Körpermaßen), entscheidest du dort, wohin sie gehen.</p>
 
-  <h2>7. Übungsfotos (jsDelivr)</h2>
+  <h2>7. Übungsvideos (YouTube) und Übungsfotos (jsDelivr)</h2>
+  <p><strong>Videos:</strong> Tippst du in der Detailansicht einer Übung auf „Videos zur Ausführung“, öffnet FORGE außerhalb der App (in der YouTube-App oder im Browser) eine YouTube-Suche. Dabei wird der Name der Übung übermittelt, auch der einer selbst angelegten Übung. Ohne den Tipp wird nichts an YouTube gesendet. Ab dann gilt die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+  <p><strong>Fotos, nur in Testversionen über TestFlight:</strong> Die Version aus dem App Store zeigt keine Übungsfotos und ruft jsDelivr nicht auf. Für TestFlight-Versionen gilt, sobald du „Übungsfotos“ im Entwicklermenü einschaltest:</p>
   <p>Öffnest du die Detailansicht einer Übung, lädt FORGE Fotos aus der frei verfügbaren Sammlung <a href="https://github.com/yuhonas/free-exercise-db">free-exercise-db</a> (GitHub) über das Content-Delivery-Netzwerk jsDelivr (<code>cdn.jsdelivr.net</code>). Wie bei jedem Abruf im Internet erhält jsDelivr dabei deine IP-Adresse, den Zeitpunkt, die angefragte Bilddatei und technische Angaben zu App und Betriebssystem. Weitere Daten sendet FORGE nicht mit. Die Fotos werden danach auf deinem Gerät zwischengespeichert. Öffnest du keine Detailansicht, findet kein Abruf statt.</p>
   <p>jsDelivr liefert Dateien über mehrere CDN-Anbieter aus, darunter Anbieter mit Sitz in den USA. Mehr dazu in der <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net">Datenschutzerklärung von jsDelivr</a>.</p>
 
@@ -126,9 +130,9 @@
   <h2>11. Empfänger</h2>
   <ul>
     <li><strong>Apple</strong>: iCloud (CloudKit), Apple Health, Absturzberichte und TestFlight.</li>
-    <li><strong>Strava</strong> (Strava, Inc., USA): nur wenn du Strava verbindest.</li>
-    <li><strong>Garmin</strong>: nur wenn du Garmin verbindest.</li>
-    <li><strong>jsDelivr</strong> und die CDN-Anbieter, über die jsDelivr ausliefert: beim Laden der Übungsfotos.</li>
+    <li><strong>Strava</strong> (Strava, Inc., USA): nur in Testversionen und nur wenn du Strava einschaltest und verbindest.</li>
+    <li><strong>Garmin</strong>: nur in Testversionen und nur wenn du Garmin einschaltest und verbindest.</li>
+    <li><strong>jsDelivr</strong> und die CDN-Anbieter, über die jsDelivr ausliefert: nur in Testversionen, beim Laden der Übungsfotos.</li>
   </ul>
   <p>Diese Anbieter handeln nicht in unserem Auftrag, sondern in eigener Verantwortung nach ihren eigenen Datenschutzbestimmungen.</p>
 
@@ -140,10 +144,10 @@
   <p>So löschst du deine Daten:</p>
   <ul>
     <li><strong>Einzelne Einheiten</strong> löschst du direkt in der App, Profilangaben änderst du in den Einstellungen. Alles Übrige löschst du mit „App zurücksetzen“.</li>
-    <li><strong>Einstellungen › Gefahrenbereich › „App zurücksetzen“</strong> löscht alle Trainings, Pläne, Profil, Körpermaße und Selbsteinschätzungen, die lokalen Erholungswerte und Einstellungen und trennt Strava und Garmin. Die Löschung erreicht deine iCloud und deine anderen Geräte, sobald die App synchronisiert; lass dein Gerät dafür online. <strong>Nicht gelöscht</strong> werden Trainings, die FORGE in Apple Health geschrieben hat (diese löschst du in der Health-App), und Kopien, die schon zu Strava oder Garmin hochgeladen wurden (diese löschst du dort).</li>
+    <li><strong>Einstellungen › Gefahrenbereich › „App zurücksetzen“</strong> löscht alle Trainings, Pläne, Profil, Körpermaße und Selbsteinschätzungen, die lokalen Erholungswerte und Einstellungen und löscht die Zugangsdaten für Strava und Garmin. Die Löschung erreicht deine iCloud und deine anderen Geräte, sobald die App synchronisiert; lass dein Gerät dafür online. <strong>Nicht gelöscht</strong> werden Trainings, die FORGE in Apple Health geschrieben hat (diese löschst du in der Health-App), und Kopien, die schon zu Strava oder Garmin hochgeladen wurden (diese löschst du dort).</li>
     <li><strong>App löschen</strong> entfernt die Daten auf diesem Gerät. Einträge im iOS-Schlüsselbund können dabei erhalten bleiben; installierst du FORGE später neu, löscht die App sie beim ersten Start. Trenne Strava und Garmin am besten vorher in der App.</li>
     <li><strong>iCloud:</strong> Unter <strong>Einstellungen › [dein Name] › iCloud › Accountspeicher verwalten › FORGE</strong> löschst du die Daten der App aus iCloud.</li>
-    <li><strong>Strava und Garmin trennen:</strong> Einstellungen › Strava › „Trennen“ bzw. Einstellungen › Garmin Connect › „Garmin trennen“. Damit löscht FORGE die gespeicherten Zugangsdaten auf diesem Gerät. Bei Strava widerruft FORGE dabei auch den Zugriff auf dein Konto. Klappt das nicht, zum Beispiel ohne Internet, oder setzt du die App nur zurück, bleibt die Freigabe bei Strava bestehen; dann widerrufst du sie in deinem Strava-Konto (Einstellungen › Meine Apps). Bei Garmin erscheint FORGE nicht als eigene App, weil die Verbindung über die inoffizielle Schnittstelle läuft.</li>
+    <li><strong>Strava und Garmin trennen (Testversionen):</strong> Einstellungen › Verbindungen › Strava › „Trennen“ bzw. Einstellungen › Verbindungen › Garmin › „Garmin trennen“. Schaltest du einen Dienst im Entwicklermenü nur aus, bleiben die Zugangsdaten auf dem Gerät gespeichert; zum Trennen schaltest du ihn wieder ein. Damit löscht FORGE die gespeicherten Zugangsdaten auf diesem Gerät. Bei Strava widerruft FORGE dabei auch den Zugriff auf dein Konto. Klappt das nicht, zum Beispiel ohne Internet, oder setzt du die App zurück, während Strava im Entwicklermenü aus ist, bleibt die Freigabe bei Strava bestehen; dann widerrufst du sie in deinem Strava-Konto (Einstellungen › Meine Apps). Bei Garmin erscheint FORGE nicht als eigene App, weil die Verbindung über die inoffizielle Schnittstelle läuft.</li>
     <li><strong>Kalender:</strong> Schaltest du „Trainingstage eintragen“ aus oder setzt die App zurück, entfernt FORGE seine Termine. Lösche sie vor dem Löschen der App auf diesem Weg, sonst bleiben sie im Kalender.</li>
     <li><strong>Apple Health:</strong> Den Zugriff entziehst du unter Einstellungen › Datenschutz &amp; Sicherheit › Health › FORGE.</li>
   </ul>
@@ -170,13 +174,14 @@
   <p class="lang"><a href="#de" hreflang="de">Deutsche Fassung oben</a> · <strong>English</strong></p>
 
   <h1>FORGE — Privacy Policy</h1>
-  <p class="updated">Last updated: 31 December 2026</p>
+  <p class="updated">Last updated: 1 January 2027</p>
 
-  <p class="lede">FORGE (“the app”) is a strength-training app for iPhone and Apple Watch. This policy tells you what data the app processes, where it goes and what rights you have. The short version: <strong>your training and health data stays on your devices and in your own private iCloud account. We, the developer, have no access to it.</strong> Data only goes to third parties if you connect Strava or Garmin, and when the app loads exercise photos from the internet. Both are described below.</p>
+  <p class="lede">FORGE (“the app”) is a strength-training app for iPhone and Apple Watch. This policy tells you what data the app processes, where it goes and what rights you have. The short version: <strong>your training and health data stays on your devices and in your own private iCloud account. We, the developer, have no access to it.</strong> The App Store version contains neither Strava nor Garmin Connect nor exercise photos from the internet. These three features exist only in test versions through TestFlight. There, Strava and Garmin Connect are experimental connections that are not finished yet. All three features are off until you switch them on in the developer menu; while a feature is off, FORGE does not contact its service. Sections 5 to 7 say what goes to third parties once you switch them on.</p>
 
   <h2>1. Controller</h2>
   <p>Alexander Senf<br>
-  <!-- TODO before publishing: add the postal address (street and number, postcode city, country). Do not invent one. -->
+  Limbacher Str. 41<br>
+  09113 Chemnitz, Germany<br>
   Email: <a href="mailto:kontakt@senf-spricht.de">kontakt@senf-spricht.de</a></p>
   <p>“We” and “us” in this policy means the developer. No data protection officer has been appointed.</p>
 
@@ -210,22 +215,26 @@
   </ul>
   <p>The app evaluates Apple Health data on your device. FORGE does not store it in iCloud (exceptions: the sleep-slider value you confirm, see section 2, a body weight you take over into your profile yourself, and what the app derives from it for your training, see section 3). It does not go to Strava or Garmin, not to us, and is not used for advertising or marketing.</p>
 
-  <h2>5. Strava (optional)</h2>
+  <h2>5. Strava (test versions only, optional)</h2>
+  <p>The App Store version has no Strava connection. In test versions it is experimental and not finished yet. In a TestFlight version this section applies if you switch on Strava in the developer menu.</p>
   <p>If you connect Strava, you sign in directly with Strava in a sign-in window. FORGE never sees your Strava password. The app receives access tokens with Strava’s activity-upload permission (<code>activity:write</code>), plus your Strava athlete ID and your Strava name. Both are kept in the iOS Keychain on this device.</p>
   <p>The upload is a FIT file of the session with exercises, sets, reps, weights, times and the session’s name. It contains no Apple Health data. You choose when this happens in Settings › Strava › “Share workouts”: “Ask each time” (default), “Auto” (every completed session is uploaded without asking again) or “Never”.</p>
   <p>Data in your Strava account is governed by <a href="https://www.strava.com/legal/privacy">Strava’s Privacy Policy</a>.</p>
 
-  <h2>6. Garmin Connect (optional)</h2>
+  <h2>6. Garmin Connect (test versions only, optional)</h2>
+  <p>The App Store version has no Garmin connection. In test versions it is experimental and not finished yet. In a TestFlight version this section applies if you switch on Garmin Connect in the developer menu.</p>
   <p>If you connect Garmin, you enter your Garmin account’s email address and password in FORGE, and a verification code if Garmin asks for one. FORGE sends these directly to Garmin (<code>sso.garmin.com</code>) and receives access tokens in return. <strong>The app does not store your password.</strong> The email address and the tokens are kept in the iOS Keychain on this device.</p>
   <p>The connection uses an <strong>unofficial interface</strong> that Garmin does not provide for other apps. It may stop working if Garmin changes something.</p>
   <ul>
-    <li><strong>Recovery data import:</strong> while Garmin is connected, FORGE fetches your HRV, resting heart rate and sleep duration from your Garmin account, plus your Garmin display name, which the interface needs for these requests. If “Take endurance training into account” is on, FORGE also reads your recent runs, rides and similar activities with duration, heart rate and training effect. The values stay on this device (section 3).</li>
+    <li><strong>Recovery data import:</strong> while Garmin is switched on and connected, FORGE fetches your HRV, resting heart rate and sleep duration from your Garmin account, plus your Garmin display name, which the interface needs for these requests. If “Take endurance training into account” is on, FORGE also reads your recent runs, rides and similar activities with duration, heart rate and training effect. The values stay on this device (section 3).</li>
     <li><strong>Workout upload:</strong> FORGE uploads the same FIT file as for Strava to Garmin Connect, then checks that the activity arrived in your account (using your activity list if needed), and names it after the session. You choose when this happens in Settings › Garmin Connect › “Upload workouts”: “Ask each time” (default), “Auto” or “Never”.</li>
   </ul>
   <p>Data in your Garmin account is governed by <a href="https://www.garmin.com/privacy/connect/">Garmin’s Privacy Policy</a>.</p>
   <p>If you share workouts yourself through the iOS share sheet (as a FIT file, as an image, or as a CSV file with all sets and your notes on sessions and exercises or with the body measurements you logged), you decide there where they go.</p>
 
-  <h2>7. Exercise photos (jsDelivr)</h2>
+  <h2>7. Exercise videos (YouTube) and exercise photos (jsDelivr)</h2>
+  <p><strong>Videos:</strong> If you tap “Technique videos” in an exercise’s detail view, FORGE opens a YouTube search outside the app (in the YouTube app or the browser). This sends the exercise’s name, including the name of an exercise you created. Nothing is sent to YouTube before you tap. From then on, <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> applies.</p>
+  <p><strong>Photos, only in test versions through TestFlight:</strong> The App Store version shows no exercise photos and does not contact jsDelivr. In a TestFlight version the following applies once you switch on “Exercise photos” in the developer menu:</p>
   <p>When you open an exercise’s detail view, FORGE loads photos from the freely available <a href="https://github.com/yuhonas/free-exercise-db">free-exercise-db</a> collection (GitHub) through the jsDelivr content delivery network (<code>cdn.jsdelivr.net</code>). As with any request on the internet, jsDelivr receives your IP address, the time, the requested image file and technical details about the app and operating system. FORGE sends no other data. The photos are then cached on your device. If you do not open a detail view, nothing is requested.</p>
   <p>jsDelivr serves files through several CDN providers, including providers based in the USA. See <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net">jsDelivr’s Privacy Policy</a>.</p>
 
@@ -256,9 +265,9 @@
   <h2>11. Recipients</h2>
   <ul>
     <li><strong>Apple</strong>: iCloud (CloudKit), Apple Health, crash reports and TestFlight.</li>
-    <li><strong>Strava</strong> (Strava, Inc., USA): only if you connect Strava.</li>
-    <li><strong>Garmin</strong>: only if you connect Garmin.</li>
-    <li><strong>jsDelivr</strong> and the CDN providers jsDelivr delivers through: when exercise photos load.</li>
+    <li><strong>Strava</strong> (Strava, Inc., USA): only in test versions and only if you switch on and connect Strava.</li>
+    <li><strong>Garmin</strong>: only in test versions and only if you switch on and connect Garmin.</li>
+    <li><strong>jsDelivr</strong> and the CDN providers jsDelivr delivers through: only in test versions, when exercise photos load.</li>
   </ul>
   <p>These providers do not act on our behalf. Each processes data under its own responsibility and its own privacy terms.</p>
 
@@ -270,10 +279,10 @@
   <p>How to delete your data:</p>
   <ul>
     <li><strong>Single sessions</strong> can be deleted directly in the app, and profile details changed in Settings. Everything else is deleted with “Factory Reset”.</li>
-    <li><strong>Settings › Danger Zone › “Factory Reset”</strong> deletes all workouts, plans, profile, body measurements and self-reports, the local recovery values and settings, and disconnects Strava and Garmin. The deletion reaches your iCloud and your other devices once the app syncs; keep your device online for this. <strong>Not deleted</strong> are workouts FORGE wrote to Apple Health (delete them in the Health app) and copies already uploaded to Strava or Garmin (delete them there).</li>
+    <li><strong>Settings › Danger Zone › “Factory Reset”</strong> deletes all workouts, plans, profile, body measurements and self-reports, the local recovery values and settings, and deletes the Strava and Garmin sign-in data. The deletion reaches your iCloud and your other devices once the app syncs; keep your device online for this. <strong>Not deleted</strong> are workouts FORGE wrote to Apple Health (delete them in the Health app) and copies already uploaded to Strava or Garmin (delete them there).</li>
     <li><strong>Deleting the app</strong> removes the data on this device. Items in the iOS Keychain may remain; if you install FORGE again later, the app deletes them on first launch. It is best to disconnect Strava and Garmin in the app first.</li>
     <li><strong>iCloud:</strong> in <strong>Settings › [your name] › iCloud › Manage Account Storage › FORGE</strong> you can delete the app’s data from iCloud.</li>
-    <li><strong>Disconnect Strava and Garmin:</strong> Settings › Strava › “Disconnect”, or Settings › Garmin Connect › “Disconnect Garmin”. FORGE then deletes the stored sign-in data on this device. For Strava, FORGE also withdraws its access to your account. If that fails, for example without internet, or if you only reset the app, the permission stays in place at Strava; you can then revoke it in your Strava account (Settings › My Apps). In your Garmin account FORGE does not appear as an app of its own, because the connection uses the unofficial interface.</li>
+    <li><strong>Disconnect Strava and Garmin (test versions):</strong> Settings › Connections › Strava › “Disconnect”, or Settings › Connections › Garmin › “Disconnect Garmin”. If you only switch a service off in the developer menu, its sign-in data stays on the device; switch it on again to disconnect. FORGE then deletes the stored sign-in data on this device. For Strava, FORGE also withdraws its access to your account. If that fails, for example without internet, or if you reset the app while Strava is off in the developer menu, the permission stays in place at Strava; you can then revoke it in your Strava account (Settings › My Apps). In your Garmin account FORGE does not appear as an app of its own, because the connection uses the unofficial interface.</li>
     <li><strong>Calendar:</strong> when you switch off “Add training days” or reset the app, FORGE removes its events. Do this before deleting the app, otherwise they stay in your calendar.</li>
     <li><strong>Apple Health:</strong> revoke access in Settings › Privacy &amp; Security › Health › FORGE.</li>
   </ul>
